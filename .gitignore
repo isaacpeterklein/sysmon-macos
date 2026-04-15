@@ -1,0 +1,4 @@
+sysmon
+*.o
+*.a
+dist/
